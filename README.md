@@ -20,12 +20,12 @@ Here is a preview of the application interface:
 
 <table>
   <tr>
-    <td align="center"><img src="images/1.png" width="280" alt="Main Window"/></td>
-    <td align="center"><img src="images/2.png" width="280" alt="Settings"/></td>
+    <td align="center"><img src="Images/1.png" width="280" alt="Main Window"/></td>
+    <td align="center"><img src="Images/2.png" width="280" alt="Settings"/></td>
   </tr>
   <tr>
-    <td align="center"><img src="images/3.png" width="280" alt="Advanced Settings"/></td>
-    <td align="center"><img src="images/4.png" width="280" alt="About"/></td>
+    <td align="center"><img src="Images/3.png" width="280" alt="Advanced Settings"/></td>
+    <td align="center"><img src="Images/4.png" width="280" alt="About"/></td>
   </tr>
 </table>
 
