@@ -1,7 +1,5 @@
 # Senpai-DNS-Changer
-A simple and modern tool to change DNS easily on Windows 10 / 11. made by PySide6. Optimized 🪶
-
-A simple, modern, and lightweight desktop application to easily change your DNS settings on Windows. Built with Python and **PySide6**, optimized for a seamless and hassle-free experience.
+A simple, modern, and lightweight desktop application to easily change your DNS settings on Windows. Built with Python and **PySide6**, optimized for a seamless and hassle-free experience.🪶
 
 ---
 
