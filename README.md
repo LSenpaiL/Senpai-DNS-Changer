@@ -1,8 +1,6 @@
 # Senpai-DNS-Changer
 A simple, modern, and lightweight desktop application to easily change your DNS settings on Windows. Built with Python and **PySide6**, optimized for a seamless and hassle-free experience.🪶
 
----
-
 ## ✨ Features
 
 - 🎯 **One-Click DNS Switching:** Easily switch between popular DNS providers (like Shecan, Radar, Google, Cloudflare, etc.) with just a click.
