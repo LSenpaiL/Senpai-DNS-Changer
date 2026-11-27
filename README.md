@@ -43,7 +43,7 @@ You can download the latest pre-compiled `.exe` version of the app directly from
 ---
 
 <div dir="rtl">
-# 🚀 سنپای دی‌ان‌اس چنجر (Senpai DNS Changer)
+## 🚀 سنپای دی‌ان‌اس چنجر (Senpai DNS Changer)
 
 یک برنامه دسکتاپ ساده، مدرن و فوق‌العاده سبک برای تغییر آسان تنظیمات DNS در ویندوز. این برنامه با استفاده از پایتون و **PySide6** ساخته شده و برای یک تجربه روان و بدون دردسر بهینه‌سازی شده است. 🪶
 
